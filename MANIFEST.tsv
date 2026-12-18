@@ -1,0 +1,6 @@
+# Hugging Face dataset llamafactory/pokemon-gpt4o-captions, revision 9a488d4d9a3285ba112b531fe0942fa1c3931bd8, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2419	-	not-copied	-	https://huggingface.co/datasets/llamafactory/pokemon-gpt4o-captions/resolve/9a488d4d9a3285ba112b531fe0942fa1c3931bd8/.gitattributes
+README.md	709	b59aacc66df69de5a22986824684d03644d34c34a6fc6902e6036d2c7013086c	size+hf-git-blob-sha1-verified	pokemon-gpt4o-captions	https://huggingface.co/datasets/llamafactory/pokemon-gpt4o-captions/resolve/9a488d4d9a3285ba112b531fe0942fa1c3931bd8/README.md
+pokemon_gpt4o_en.parquet	80799428	13b5fea667967c9eae8243e6ca535255a3e5067a400b5508e9d0d833fbb2fc02	size+hf-lfs-sha256-verified	pokemon-gpt4o-captions	https://huggingface.co/datasets/llamafactory/pokemon-gpt4o-captions/resolve/9a488d4d9a3285ba112b531fe0942fa1c3931bd8/pokemon_gpt4o_en.parquet
+pokemon_gpt4o_zh.parquet	80801878	f00f21a21282f1a5181328834440b2746337f76aaa8725eff2f241e2c7f6ab15	size+hf-lfs-sha256-verified	pokemon-gpt4o-captions	https://huggingface.co/datasets/llamafactory/pokemon-gpt4o-captions/resolve/9a488d4d9a3285ba112b531fe0942fa1c3931bd8/pokemon_gpt4o_zh.parquet
